@@ -1,0 +1,19 @@
+
+# virtual environment
+turbo_rul_venv/
+venv/
+
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+data/unprocessed/*
+!data/unprocessed/train_FD001.txt
+!data/unprocessed/test_FD001.txt
+!data/unprocessed/RUL_FD001.txt
+!data/unprocessed/readme.txt
+!data/processed/
+!figures/
+*.pkl
