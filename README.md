@@ -2,7 +2,7 @@
     
 Case Study Predictive Maintenance Using NASA C-MAPSS Data
 
-This repository contains my end-to-end solution for a technical case study focused on predicting the Remaining Useful Life (RUL) of aircraft turbofan engines using time-series sensor data from NASA’s Prognostics Center of Excellence (C-MAPSS simulation dataset).
+This repository contains my end to end solution for a technical case study focused on predicting the Remaining Useful Life (RUL) of aircraft turbofan engines using time-series sensor data from NASA’s Prognostics Center of Excellence (C-MAPSS simulation dataset).
 
 The objective is to analyze degradation patterns in engine sensors, engineer informative features, train multiple regression models, and evaluate their performance in the context of predictive maintenance and fleet operations.
 
@@ -46,7 +46,7 @@ turbofan_rul_case_study/
 │
 ├── analysis.ipynb
 │
-├── RUL_Modeling_NASA_Turbofan_Case_Study_Report.pdf
+├── Turbofan_RUL_Prediction_Case_Study_Report_Omkar_Singh.pdf
 │
 ├── requirements.txt
 └── README.md
@@ -67,7 +67,7 @@ cycle → Time step (flight cycle)
 
 op1, op2, op3 → Operational settings
 
-s1 … s21 → Sensor measurements
+s1 …...  s21 → Sensor measurements
 
 Training trajectories run until failure.
 Test trajectories stop before failure, and a separate file provides the true RUL.
@@ -181,7 +181,7 @@ and execute cells sequentially.
 
 analysis.ipynb → full technical workflow
 
-RUL_Modeling_NASA_Turbofan_Case_Study_Report.pdf → executive summary report
+Turbofan_RUL_Prediction_Case_Study_Report_Omkar_Singh.pdf → executive summary report
 
 README.md → project documentation
 
